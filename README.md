@@ -5,7 +5,7 @@
   <ul align="center" style="list-style: none">
     <summary>
       <h1>
-        Pablo here, nice to meet you!👋🏼
+        Please promise me you are not a bot
       </h1>
     </summary>
   </ul>
@@ -14,18 +14,19 @@
 **<h3 align="left">Connect with me:</h3>** 
 <p align="left"> <a href="https://www.linkedin.com/in/pablo-doblado-b02609263/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> </p>
 
- **<h3 align="left">🚀 Passionate Biomedical Engineer mainly interested in Software Development, both developing useful applications and conducting data-driven research. I am committed to leveraging the most effective technologies to optimize systems and drive meaningful innovation. </h3>**
+ **<h3 align="left">🚀 Passionate Biomedical Engineer mainly interested in technology, meaning so developing useful applications, conducting data-driven research, improving daily quality of life, mostly everything that seems challenging and interesting to me. </h3>**
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 💼 I'm currently working on: **💻 Developing a training management application through Spring Boot**
-- 🌱 I'm currently learning: **📚 Angular** 
-- 💬 Ask me about: **💡 How to find robust approaches to solve complex problems**
-- ⚡ Fun fact: **🎢 100% of Junior Developers are in fact Juniors**
+- 💼 Current side project: **💻 NBA web page that analyzes physical load impact on the players and the games**
+- 🌱 I'm currently learning: **📚 Where I want to move my career to** 
+- 💬 Ask me about: **💡 Anything related with personal health (habits, food, sport...)**
+
 
  **<h3 align="left">Skills</h3>**
 
-<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: left;"><img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=kotlin" height="48" alt="Kotlin" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=typescript" height="48" alt="TypeScript" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=javascript" height="48" alt="JavaScript" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=angular" height="48" alt="Angular" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=spring" height="48" alt="Spring" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=laravel" height="48" alt="Laravel" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=postgresql" height="48" alt="PostgreSQL" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=firebase" height="48" alt="Firebase" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=tensorflow" height="48" alt="TensorFlow" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=pytorch" height="48" alt="PyTorch" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VSCode" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=idea" height="48" alt="Intellij" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=eclipse" height="48" alt="Eclipse" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=notion" height="48" alt="Notion" style="margin-right: 12px"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: left;"><img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=typescript" height="48" alt="TypeScript" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=angular" height="48" alt="Angular" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=spring" height="48" alt="Spring" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" style="margin-right: 12px"> <img src="https://skillicons.dev/icons?i=githubcopilot" height="48" alt="GitHub Copilot" style="margin-right: 12px"></div>
+
 
  **<h3 align="left">Contact</h3>**
 
